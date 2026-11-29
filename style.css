@@ -197,12 +197,27 @@ Navigation for all pages
    ========================*/
 
 .hero-banner {
-    background-color: var(--color-green-dark);
-    padding: 60px 20px;
+    position: relative;
+	border: solid 1px #BF8B2E;
 }
 
-.hero-banner h1 {
-    color: white;
+.header-title-home {
+	font-family: "Poppins", sans-serif;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	font-size: clamp(1.2rem, 4.5vw, 4rem);
+	font-weight: 500;
+	line-height: 1.2;
+}
+
+#scbi-img {
+	width: 100%;
+	height: auto;
+	display: block;
+	
 }
 
 .circle-img {
@@ -226,6 +241,10 @@ Navigation for all pages
     padding: 20px;
     max-width: 500px;
     margin: 0 auto;
+}
+/* I do my own thing. */
+.card-info-text {
+	color: #8A6420;
 }
 
 .cta-btn {
